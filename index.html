@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      body {
+        background-image: url("sky.jpg");
+        background-position: center;
+        height: 90vh;
+        box-sizing: border-box;
+        background-size: 500px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .earth {
+        width: 400px;
+        height: 400px;
+        animation: spin 60s linear infinite;
+      }
+      @keyframes spin {
+        from {
+          transform: rotate(0deg);
+        }
+        to {
+          transform: rotate(360deg);        
+        } 
+      }
+    </style>
+    <title>Animation</title>
+  </head>
+  <body>
+    <img src="earth.png" class="earth" alt="Earth" />
+  </body>
+</html>
